@@ -1,0 +1,24 @@
+
+# Environment variables and API keys
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# IDE settings
+.vscode/
+.idea/
+
+# Resume files - may contain personal information
+resumes/
+
+# OS generated files
+.DS_Store
+Thumbs.db
