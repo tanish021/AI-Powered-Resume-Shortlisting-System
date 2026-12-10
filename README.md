@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI-Powered Resume Shortlisting System
 
 An LLM-powered resume screening and candidate ranking system built using Python, Groq API, and Pydantic.
@@ -452,3 +453,6 @@ Through this project, I explored:
 **Built with Python, Groq API, Pydantic and GPT-OSS-120B.**
 
 *An exploration of how LLMs can simplify and automate resume screening and candidate evaluation.*
+=======
+# AI-Powered-Resume-Shortlisting-System
+>>>>>>> 35db5d2c369157c826836d3fcdf11a1743ce3d38
